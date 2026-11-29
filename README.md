@@ -21,6 +21,6 @@ The first commit is the original 0.31.2 code. Each of the next 41 is one change 
 
 - Full write-up: [results](https://github.com/knownquantity/Mob/blob/main/results/pushmain-analysis.md)
 - The official project: [commonmark/commonmark.js](https://github.com/commonmark/commonmark.js)
-- The untouched original is on this fork's `master` branch.
+- The exact starting point: the official [0.31.2 release](https://github.com/commonmark/commonmark.js/tree/0.31.2) (its `lib/` is identical to this branch's first commit). This fork's `master` mirrors the official project, which has moved on since 0.31.2.
 
 commonmark.js is BSD-licensed; see `LICENSE`.
