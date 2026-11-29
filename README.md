@@ -70,7 +70,7 @@ The swarm first pushed these commits on top of a copy of the 0.31.2 code, so the
 
 ## More
 
-- Full write-up: [results](https://github.com/knownquantity/Mob/blob/main/results/pushmain-analysis.md)
+- Full write-up: [results](https://github.com/knownquantity/Mob/blob/main/results/commonmark-speedup/analysis.md)
 - The official project: [commonmark/commonmark.js](https://github.com/commonmark/commonmark.js)
 - The exact starting point: the official [0.31.2 release](https://github.com/commonmark/commonmark.js/tree/0.31.2). This fork's `master` mirrors the official project, which has moved on since 0.31.2.
 
